@@ -10,6 +10,10 @@
 허위 전제 뉴스 질의에서 단일 LLM과 역할 분리 멀티 에이전트의 환각 비교 실험  
 역할: 실험 설계 전반
 
+**[Cart to Chart](https://github.com/kimjiwoo0603/Cart-To-Chart)** · 빅데이터시각화 팀프로젝트
+유행(Google 검색량 급증)과 Amazon에서의 실제 구매, 그리고 구매 후 남기는 리뷰는 어떤 관계가 있는가?
+역할 : 시스템 설계 전반 참여, Google trend 급증과 리뷰의 감정 분석 상관 담당
+
 ## Study
 **[ToBig's 26기](https://github.com/kimjiwoo0603/tobigs-26th)** · 빅데이터 분석 연합동아리  
 정규세션 과제(Transformer, NLP, SQL, 데이터 시각화, A/B 테스트 등)와 논문 리뷰를 매주 진행하고 있습니다.
